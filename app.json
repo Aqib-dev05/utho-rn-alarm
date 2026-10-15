@@ -27,7 +27,7 @@
         {
           "android": {
             "minSdkVersion": 27,
-            "buildArchs": ["arm64-v8a", "armeabi-v7a", "x86_64", "x86"]
+            "buildArchs": ["arm64-v8a", "armeabi-v7a"]
           }
         }
       ],
