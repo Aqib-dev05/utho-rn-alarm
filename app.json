@@ -7,12 +7,12 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#12163A",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
+      // "adaptiveIcon": {
+      //   "backgroundColor": "#12163A",
+      //   "foregroundImage": "./assets/android-icon-foreground.png",
+      //   "backgroundImage": "./assets/android-icon-background.png",
+      //   "monochromeImage": "./assets/android-icon-monochrome.png"
+      // },
       "predictiveBackGestureEnabled": false,
       "package": "com.aqib.utho",
        "versionCode": 1
